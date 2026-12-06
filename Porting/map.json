@@ -32,11 +32,13 @@
       "Sources/SwiftAIAlibaba/AlibabaProvider.swift",
       "Sources/SwiftAIAlibaba/AlibabaRequestPreparation.swift",
       "Sources/SwiftAIAlibaba/AlibabaTools.swift",
-      "Sources/SwiftAIAlibaba/AlibabaVideoModels.swift"
+      "Sources/SwiftAIAlibaba/AlibabaVideoModels.swift",
+      "Sources/SwiftAIAlibaba/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIAlibabaTests/AlibabaProviderLanguageAndVideoTests.swift",
       "Tests/SwiftAIAlibabaTests/AlibabaProviderTests.swift",
+      "Tests/SwiftAIAlibabaTests/AlibabaReasoningAndCacheUpstreamTests.swift",
       "Tests/SwiftAIAlibabaTests/AlibabaUpstreamParityTests.swift",
       "Tests/SwiftAIAlibabaTests/FixtureDownloadTransport.swift",
       "Tests/SwiftAIAlibabaTests/TestSupport.swift",

@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/alibaba",
-      "reviewedVersion": "2.0.95",
+      "reviewedVersion": "2.0.99",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.alibaba`, `AlibabaLanguageModel`, `AlibabaEmbeddingModel`, `AlibabaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.alibaba`, `AlibabaLanguageModel`, `AlibabaEmbeddingModel`, `AlibabaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-aHWM+CPIl52W2vDq3/DNulJdRWxSnkNVpqkW3vpVGB8Fv1lBNKl0ZMJOuHPEuCj6rwGBCF5kwL1+AZs/5OIGSw==",
-      "sourceRef": "npm:@ai-sdk/alibaba@2.0.95",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-p9EV2rUc2FI+C2MX5Xl12HTDdkY1oSdV9SMA9axkVdLGzpBKvHYGgcw2NaGf7wKl+hWooah8o/ACoJF3c1wNng==",
+      "sourceRef": "npm:@ai-sdk/alibaba@2.0.99",
+      "testRef": "eb1102fb5db5a9b28a7b6d33047dced080bac82b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -17,7 +17,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

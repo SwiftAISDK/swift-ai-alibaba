@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.2
+## 1.3.0
 
-- Alibaba’s explicit catalog keeps the same language request policies for preserved thinking and JSON Schema, plus the same embedding and video routes. Refresh the native npm request identity. Reviewed npm @ai-sdk/alibaba 2.0.93 to 2.0.95. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.
-  Compatibility: Source-compatible user-agent refresh. Documented model IDs and request behavior are unchanged.
+- Send model-specific reasoning effort or token budgets, forward cache TTL and video content, and normalize supported video resolution tiers. Upstream evidence reviewed against @ai-sdk/alibaba 2.0.99.
+  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0.

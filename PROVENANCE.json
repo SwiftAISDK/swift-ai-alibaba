@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-alibaba",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.6.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Alibaba’s explicit catalog keeps the same language request policies for preserved thinking and JSON Schema, plus the same embedding and video routes. Refresh the native npm request identity. Reviewed npm @ai-sdk/alibaba 2.0.93 to 2.0.95. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible user-agent refresh. Documented model IDs and request behavior are unchanged."
+      "id": "weekly-upstream-20261206",
+      "notes": "Send model-specific reasoning effort or token budgets, forward cache TTL and video content, and normalize supported video resolution tiers. Upstream evidence reviewed against @ai-sdk/alibaba 2.0.99.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-alibaba",
   "upstream": [
     {
       "name": "@ai-sdk/alibaba",
-      "reviewedVersion": "2.0.95",
+      "reviewedVersion": "2.0.99",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.alibaba`, `AlibabaLanguageModel`, `AlibabaEmbeddingModel`, `AlibabaProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.alibaba`, `AlibabaLanguageModel`, `AlibabaEmbeddingModel`, `AlibabaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-aHWM+CPIl52W2vDq3/DNulJdRWxSnkNVpqkW3vpVGB8Fv1lBNKl0ZMJOuHPEuCj6rwGBCF5kwL1+AZs/5OIGSw==",
-      "sourceRef": "npm:@ai-sdk/alibaba@2.0.95",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-p9EV2rUc2FI+C2MX5Xl12HTDdkY1oSdV9SMA9axkVdLGzpBKvHYGgcw2NaGf7wKl+hWooah8o/ACoJF3c1wNng==",
+      "sourceRef": "npm:@ai-sdk/alibaba@2.0.99",
+      "testRef": "eb1102fb5db5a9b28a7b6d33047dced080bac82b",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -40,7 +40,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -59,7 +59,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Porting/map.json",
-      "sha256": "3c841813638209edaa03eedb6c8f36ea641086b10b311d376cfc40c9fd58a22e"
+      "sha256": "593029271cb7ea66d402a4c567e0a85a95931ec4ebacabf063bf7a236b97a8f0"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/README.md",
@@ -71,11 +71,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaModels.swift",
-      "sha256": "0c70eeea4aef71ebb665ed3cfe646a37b720b490f1a883f7b80b1e862660100d"
+      "sha256": "626f46384415446c9c8cd8c71d39c0a116a0ab61aff1df2d66cd0b5bc3104a9d"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaOptions.swift",
-      "sha256": "c79b96b70b8ac2b8a63e99dd4cfffcb6509e50dc08d843cdfc04d3efd235bb9a"
+      "sha256": "fef22073a4e36569e4c6ca2330d7a919b2e782de00c46a985a40983c56f33328"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaParsing.swift",
@@ -83,11 +83,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaProvider.swift",
-      "sha256": "2d8b474ef8a644c6c1bc9e873baaaec3a6d218b0d880ae72d10137609112ffd7"
+      "sha256": "7314bae0ba0aaa176e1d14d6c01534430ae401aed25f6d8c2e3ea242d80bef2f"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaRequestPreparation.swift",
-      "sha256": "9b4d72f38bcfd4550c0c3fdaef2b65f7f67df46302b98bbb8b17cee57e5579d7"
+      "sha256": "f8fa3700b8668268706247499520f41e5ffb0024b4a94acb1e631ff906bd0d38"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaTools.swift",
@@ -95,7 +95,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaVideoModels.swift",
-      "sha256": "49e61cc41dfdf1001a81b6f0f54aab989898da8c492d123cd7dbe05320caa1e8"
+      "sha256": "4898c67f7d24d80d28a6bb5c1ad154915f62e10a5627d127ad2db108f877bd45"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/PublishedModelCapabilities.swift",
+      "sha256": "004c526a3bffb70a726bb66a3a2f12638f7ad9f2cd7627d77350876c82602f7d"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaProviderLanguageAndVideoTests.swift",
@@ -103,7 +107,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaProviderTests.swift",
-      "sha256": "99a6f80b79e73b1d48a530c81ce3a8060034f6f485f01bf8232bc1e2f422b570"
+      "sha256": "f0c5cbecdf21c81a7078ec926193fb954ec7724c939fc31769fc982ba5d585a9"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaReasoningAndCacheUpstreamTests.swift",
+      "sha256": "b7bf917f269de715a2fa291b1d28ad3e2bbcd98a3a937b0bb541537884999756"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaUpstreamParityTests.swift",
