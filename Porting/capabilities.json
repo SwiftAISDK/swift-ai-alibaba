@@ -24,6 +24,6 @@
         "description": "Fallback API key, read when `ALIBABA_API_KEY` is not set."
       }
     ],
-    "notes": "Qwen chat models, DashScope text embeddings and Wan video generation through Alibaba Cloud's international DashScope endpoint. Supports thinking controls, JSON Schema output on newer Qwen models, and asynchronous video tasks that are polled until completion."
+    "notes": "Qwen chat with thinking controls and JSON Schema, DashScope text embeddings and resumable Wan video tasks including HappyWan audio references and last-frame output."
   }
 ]

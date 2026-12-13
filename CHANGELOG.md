@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0
+## 1.4.0
 
-- Send model-specific reasoning effort or token budgets, forward cache TTL and video content, and normalize supported video resolution tiers. Upstream evidence reviewed against @ai-sdk/alibaba 2.0.99.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0.
+- Start and resume DashScope video tasks. Add HappyWan audio references, task type, output format and last-frame metadata.
+  Compatibility: Unary generation remains available. Older Wan models warn when given Wan 3 task options. MOV results report video/quicktime.

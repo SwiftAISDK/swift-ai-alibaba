@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/alibaba",
-      "reviewedVersion": "2.0.99",
+      "reviewedVersion": "2.0.104",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.alibaba`, `AlibabaLanguageModel`, `AlibabaEmbeddingModel`, `AlibabaProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "Packages/swift-ai-alibaba/Porting/upstream-tests.json and Tests/SwiftAISDKTests/MediaOperationCompatibilityTests.swift",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-p9EV2rUc2FI+C2MX5Xl12HTDdkY1oSdV9SMA9axkVdLGzpBKvHYGgcw2NaGf7wKl+hWooah8o/ACoJF3c1wNng==",
-      "sourceRef": "npm:@ai-sdk/alibaba@2.0.99",
-      "testRef": "eb1102fb5db5a9b28a7b6d33047dced080bac82b",
+      "archiveIntegrity": "sha512-655N391CqYOxauY/EKwiKQfOHhEweT3IhZmXL7dCh2Xf2edJUEE9NG6C/AQmKhbs1uQ/cCuxGzyP0F6E28uaKQ==",
+      "sourceRef": "npm:@ai-sdk/alibaba@2.0.104",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -17,7 +17,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Start and resume DashScope video tasks. Add HappyWan audio references, task type, output format and last-frame metadata. Unary generation remains available. Older Wan models warn when given Wan 3 task options. MOV results report video/quicktime."
     }
   ]
 }
