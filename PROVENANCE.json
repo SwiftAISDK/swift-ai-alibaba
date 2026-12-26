@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-alibaba",
-  "version": "1.4.0",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.5.0",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Start and resume DashScope video tasks. Add HappyWan audio references, task type, output format and last-frame metadata.",
-      "compatibility": "Unary generation remains available. Older Wan models warn when given Wan 3 task options. MOV results report video/quicktime."
+      "id": "weekly-upstream-20261226",
+      "notes": "Accept inline and hosted audio in chat.",
+      "compatibility": "Pass the audio MIME type to select the wire format. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-alibaba",
   "upstream": [
     {
       "name": "@ai-sdk/alibaba",
-      "reviewedVersion": "2.0.104",
+      "reviewedVersion": "2.0.111",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-alibaba/Porting/upstream-tests.json and Tests/SwiftAISDKTests/MediaOperationCompatibilityTests.swift",
+      "evidence": "Packages/swift-ai-alibaba/Porting/map.json and the package test suite. Matching-release comparison for 2.0.104 to 2.0.111.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-655N391CqYOxauY/EKwiKQfOHhEweT3IhZmXL7dCh2Xf2edJUEE9NG6C/AQmKhbs1uQ/cCuxGzyP0F6E28uaKQ==",
-      "sourceRef": "npm:@ai-sdk/alibaba@2.0.104",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-CSohu5XTfvYLX199KM9XCyegaVS2ZpNtVyM7qwOE2/wTTv4j8KzO+ixB+gZnskByJr66VcFIOcZ6ObneBTW3qA==",
+      "sourceRef": "npm:@ai-sdk/alibaba@2.0.111",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -40,7 +40,7 @@
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "Start and resume DashScope video tasks. Add HappyWan audio references, task type, output format and last-frame metadata. Unary generation remains available. Older Wan models warn when given Wan 3 task options. MOV results report video/quicktime."
+      "contractReview": "Route chat audio URLs and inline audio using input_audio, with media type derived formats."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -75,7 +75,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaModels.swift",
-      "sha256": "626f46384415446c9c8cd8c71d39c0a116a0ab61aff1df2d66cd0b5bc3104a9d"
+      "sha256": "45e21152b7a8b7172cbe4bd462d34c9974f0ecafe105711b57cd4129520a8bfb"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaOptions.swift",
@@ -87,11 +87,11 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaProvider.swift",
-      "sha256": "26c7c604a7b79737d3e1ffa5fc9a0f32cbaf97b68650b70f9fe71d3b99f72150"
+      "sha256": "b9caa8023889cec12e58a7b648a7485881fe9731d3085171c2a12bc4b43d75ba"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaRequestPreparation.swift",
-      "sha256": "f8fa3700b8668268706247499520f41e5ffb0024b4a94acb1e631ff906bd0d38"
+      "sha256": "81b9b4be830071cdc9018818022e8563321b45d9d5c08cb11d65f936468896ee"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Sources/SwiftAIAlibaba/AlibabaTools.swift",
@@ -111,7 +111,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaProviderTests.swift",
-      "sha256": "4c084dc08abdf729dc9dd729bec743578b309c605ee7ed9a89e2df538551827c"
+      "sha256": "d8992b71e15ea146dee1d968c547967971d6cba332ff8b0c6ed1e0179130a467"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaReasoningAndCacheUpstreamTests.swift",
@@ -119,7 +119,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaUpstreamParityTests.swift",
-      "sha256": "dd4cd6ee33a3267d9432f5a60cf84d36c6dffdea6708ac2ce3b126fbd121d355"
+      "sha256": "1434288906cb95da1147ec714902ee5804817535b757c7ec4394bba2abc28481"
     },
     {
       "canonicalPath": "Packages/swift-ai-alibaba/Tests/SwiftAIAlibabaTests/AlibabaVideoTaskUpstreamTests.swift",
